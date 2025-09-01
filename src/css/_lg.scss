@@ -1,0 +1,6 @@
+@use "var";
+
+body {
+  background: var.$back;
+  color: var.$text;
+}
