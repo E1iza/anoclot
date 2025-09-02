@@ -54,6 +54,13 @@ module.exports = {
           }
         }
       },
+      {
+        test: /\.(png|jpg|jpeg|gif|svg|webp)$/i,
+        type: 'asset/resource',
+        generator: {
+          filename: 'images/[name][ext]' // или '[hash][ext]' для кэширования
+        }
+      },
     ]
   }
 }
