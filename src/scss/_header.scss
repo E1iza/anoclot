@@ -1,0 +1,76 @@
+@use "var";
+
+header {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  right: 40px;
+  width: calc(100% - 80px);
+  height: 57px;
+  display: flex;
+  z-index: 1;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var.$text;
+  text-transform: uppercase;
+
+  .header__svg-small {
+    width: 16px;
+    height: 16px;
+  }
+
+  .header__svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .header__svg-large {
+    width: 80px;
+    height: 57px;
+  }
+
+  .header__nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 10px;
+  }
+
+  .header__phone {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+    }
+  }
+
+  .header__user {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    .header__email {
+      width: 130px;
+      overflow: hidden;
+    }
+
+    .header__points {
+      font-size: 12px;
+      font-weight: 400;
+      text-transform: lowercase;
+    }
+  }
+
+  .header__account {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+}
