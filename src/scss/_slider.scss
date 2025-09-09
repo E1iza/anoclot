@@ -3,7 +3,7 @@
 .slider {
   position: relative;
 
-  .slider__image {
+  &__image {
     width: 100%;
     margin: 0;
     height: auto;
@@ -11,31 +11,15 @@
     z-index: -1;
   }
 
-  .slider__arrow {
-    width: 40px;
-    height: 40px;
+  .button_left {
     position: absolute;
     top: calc(50% - 20px);
-    background-color: var.$gray;
-    border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    img {
-      width: 20px;
-    }
-  }
-
-  .slider__arrow_prev {
     left: 20px;
   }
 
-  .slider__arrow_next {
+  .button_right {
+    position: absolute;
+    top: calc(50% - 20px);
     right: 20px;
-
-    img {
-      rotate: 180deg;
-    }
   }
 }

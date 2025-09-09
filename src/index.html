@@ -9,7 +9,7 @@
     <div class="header__logo">
       <img src="assets/img/header/logo.svg" alt="logo" class="header__svg-large">
     </div>
-    <nav class="header__nav">
+    <nav class="header__nav hide-on-mobile">
       <ul>
         <li>аниме</li>
         <li>футболки</li>
@@ -34,15 +34,139 @@
       <img src="assets/img/header/heart.svg" alt="heart" class="header__svg">
       <img src="assets/img/header/shopping-bag.svg" alt="shopping-bag" class="header__svg">
     </div>
+    <div class="header__menu">
+      <img src="assets/img/header/menu.svg" alt="search">
+    </div>
   </header>
   <main>
     <div class="slider">
       <img src="assets/img/slider/slide1.png" alt="Header" class="slider__image">
-      <div class="slider__arrow slider__arrow_prev">
-        <img src="assets/img/slider/arrow.svg" alt="prev">
+      <button class="button button_large button_dark-gray button_left">
+        <img src="assets/img/arrow.svg" alt="next" class="button__arrow_prev">
+      </button>
+      <button class="button button_large button_dark-gray button_right">
+        <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+      </button>
+    </div>
+    <div class="collections">
+      <div class="card">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Магическая битва</p>
+          </div>
+          <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image">
+          <img src="assets/img/collections/magic_battle.png" alt="magic_battle">
+        </div>
       </div>
-      <div class="slider__arrow slider__arrow_next">
-        <img src="assets/img/slider/arrow.svg" alt="next">
+      <div class="card">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Человек-бензопила</p>
+          </div>
+          <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image">
+          <img src="assets/img/collections/chainsaw_man.png" alt="chainsaw_man">
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Евангелион</p>
+          </div>
+          <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image">
+          <img src="assets/img/collections/evangelion.png" alt="evangelion">
+        </div>
+      </div>
+      <div class="card card_double">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Клинок, рассекающий демонов</p>
+          </div>
+          <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image card__image_large">
+          <img src="assets/img/collections/demon_slayer_blade.png" alt="demon_slayer_blade">
+        </div>
+      </div>
+      <div class="card card_double">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Берсерк</p>
+          </div>
+          <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image card__image_large">
+          <img src="assets/img/collections/berserk.png" alt="berserk">
+        </div>
+      </div>
+      <div class="collections__title">
+        <h2>Популярные коллекции</h2>
+        <button class="button button_long button_dark-gray">
+          <span>все коллекции</span>
+          <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+        </button>
+      </div>
+      <div class="card">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Моя геройская академия</p>
+          </div>
+          <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image">
+          <img src="assets/img/collections/my_hero_academia.png" alt="my_hero_academia">
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Блич</p>
+          </div>
+          <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image">
+          <img src="assets/img/collections/bleach.png" alt="bleach">
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__container">
+          <div class="card__header">
+            <h3 class="card__title">коллекция</h3>
+            <p class="card__subtitle">Ванпачмен</p>
+          </div>
+            <button class="button button_small button_gray">
+            <img src="assets/img/arrow.svg" alt="next" class="button__arrow_next">
+          </button>
+        </div>
+        <div class="card__image">
+          <img src="assets/img/collections/one-punch_man.png" alt="one-punch_man">
+        </div>
       </div>
     </div>
   </main>

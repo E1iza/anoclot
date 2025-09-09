@@ -1,8 +1,25 @@
 @use "scss/var";
-@use "scss/fonts";
-@use "scss/lg";
 @use "scss/header";
 @use "scss/main";
+@use "scss/mixins";
+@use "scss/ui/button";
+@use "scss/ui/card";
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('./assets/fonts/Manrope-Bold.ttf') format('ttf');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('./assets/fonts/Manrope-Regular.ttf') format('ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 body {
   background-color: var.$back;
@@ -11,4 +28,18 @@ body {
   min-height: 100vh;
   font-family: "Manrope", sans-serif;
   font-weight: 700;
+}
+
+.hide-on-mobile {
+  display: none !important;
+
+  @include mixins.respond-to('xl'){
+    display: block !important;
+  }
+}
+
+.show-on-mobile {
+  @include mixins.respond-to('xl'){
+    display: none !important;
+  }
 }

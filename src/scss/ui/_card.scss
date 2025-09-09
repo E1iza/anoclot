@@ -1,0 +1,81 @@
+@use "../var";
+@use "../mixins";
+
+.card {
+  background-color: var.$dark-gray;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 12px 0 12px 12px;
+  }
+
+  &__title {
+    color: var.$light-gray;
+    font-size: 10px;
+    padding: 0;
+    margin: 0;
+  }
+
+  &__subtitle {
+    color: var.$text;
+    font-size: 16px;
+    padding: 0;
+    margin: 4px 0 0 0;
+  }
+
+  &__image {
+    border-radius: 20px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  @include mixins.respond-to('sm') {
+    height: 180px;
+  }
+
+  @include mixins.respond-to('md') {
+    height: 257px;
+
+    &__image {
+      width: 135px;
+      height: 179px;
+      position: absolute;
+      bottom: 0;
+      right: 0;
+    }
+  }
+
+  @include mixins.respond-to('xl') {
+    height: 178px;
+
+    &_double {
+      height: 329px;
+      grid-row: span 2;
+    }
+  }
+
+  @include mixins.respond-to('2xl') {
+    &_double {
+      height: 333px;
+    }
+
+    &__image_large {
+      width: 181px;
+      position: absolute;
+      bottom: 0;
+      right: 0;
+    }
+  }
+}

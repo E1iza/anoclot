@@ -27,6 +27,13 @@ module.exports = {
       filename: 'index.[contenthash].scss'
     })
   ],
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, 'src'),
+      '@assets': path.resolve(__dirname, 'src/assets'),
+      '@fonts': path.resolve(__dirname, 'src/assets/fonts')
+    }
+  },
   module: {
     rules: [
       {
@@ -37,7 +44,7 @@ module.exports = {
         test: /\.s[ac]ss$/i,
         use: [
           devMode ? "style-loader" : MiniCssExtractPlugin.loader,
-          "scss-loader",
+          "css-loader",
           "sass-loader",
         ],
       },

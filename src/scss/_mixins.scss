@@ -1,0 +1,16 @@
+@use "var";
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == 'xs' {
+    @media screen and (max-width: #{var.$breakpoint-md - 1}) { @content; }
+  }
+  @else if $breakpoint == 'md' {
+    @media screen and (min-width: #{var.$breakpoint-md}) { @content; }
+  }
+  @else if $breakpoint == 'xl' {
+    @media screen and (min-width: #{var.$breakpoint-xl}) { @content; }
+  }
+  @else if $breakpoint == '2xl' {
+    @media screen and (min-width: #{var.$breakpoint-2xl}) { @content; }
+  }
+}

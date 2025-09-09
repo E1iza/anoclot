@@ -1,0 +1,51 @@
+@use "../var";
+
+.button {
+  border-radius: 10px;
+  border: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &__arrow_prev {
+    width: 20px;
+    height: 20px;
+    rotate: 180deg;
+  }
+
+  &__arrow_next {
+    width: 20px;
+    height: 20px;
+  }
+
+  &_small {
+    width: 32px;
+    height: 32px;
+  }
+
+  &_large {
+    width: 40px;
+    height: 40px;
+  }
+
+  &_long {
+    width: 179px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: var.$text;
+  }
+
+  &_gray {
+    background-color: var.$gray;
+  }
+
+  &_dark-gray {
+    background-color: var.$dark-gray;
+  }
+}

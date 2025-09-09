@@ -1,6 +1,7 @@
 @use "var";
+@use "mixins";
 
-header {
+.header {
   position: absolute;
   top: 40px;
   left: 40px;
@@ -15,22 +16,27 @@ header {
   color: var.$text;
   text-transform: uppercase;
 
-  .header__svg-small {
+  &__svg-small {
     width: 16px;
     height: 16px;
   }
 
-  .header__svg {
-    width: 20px;
-    height: 20px;
+  &__svg {
+    width: 16px;
+    height: 16px;
+
+    @include mixins.respond-to(xl) {
+      width: 20px;
+      height: 20px;
+    }
   }
 
-  .header__svg-large {
+  &__svg-large {
     width: 80px;
     height: 57px;
   }
 
-  .header__nav ul {
+  &__nav ul {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -38,7 +44,7 @@ header {
     gap: 10px;
   }
 
-  .header__phone {
+  &__phone {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -51,26 +57,35 @@ header {
     }
   }
 
-  .header__user {
+  &__user {
     display: flex;
     align-items: center;
     gap: 4px;
-
-    .header__email {
-      width: 130px;
-      overflow: hidden;
-    }
-
-    .header__points {
-      font-size: 12px;
-      font-weight: 400;
-      text-transform: lowercase;
-    }
   }
 
-  .header__account {
+  &__email {
+    width: 130px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  &__points {
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: lowercase;
+  }
+
+  &__account {
     display: flex;
     justify-content: space-between;
     gap: 20px;
+  }
+
+  &__menu {
+    svg {
+      width: 24px;
+      height: 24px;
+    }
   }
 }
